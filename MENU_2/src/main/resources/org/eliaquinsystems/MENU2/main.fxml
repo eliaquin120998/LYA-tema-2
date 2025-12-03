@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.eliaquinsystems.MENU2.MenuController"
+            prefWidth="1000" prefHeight="700"
+            style="-fx-background-color: linear-gradient(to bottom right, #D9F1FF, #EAFBFF);">
+
+    <!-- ENCABEZADO NUEVO TIPO BARRA SUPERIOR -->
+    <top>
+        <HBox spacing="10"
+              style="-fx-background-color: rgba(255,255,255,0.45);
+                     -fx-background-radius: 0 0 15 15;
+                     -fx-padding: 20;
+                     -fx-border-color: #A5E6FF;
+                     -fx-border-width: 0 0 2 0;">
+            <Label text="Menú de Proyectos — Unidad 2"
+                   style="-fx-font-size: 24px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #006F9A;
+                          -fx-effect: dropshadow(gaussian, #7FC8EA, 10, 0.4, 0, 0);" />
+        </HBox>
+    </top>
+
+    <!-- LATERAL IZQUIERDO GLASS UI -->
+    <left>
+        <VBox spacing="14"
+              style="-fx-background-color: rgba(255,255,255,0.55);
+                     -fx-background-radius: 12;
+                     -fx-border-radius: 12;
+                     -fx-border-color: #9BD7E8;
+                     -fx-border-width: 2;"
+              BorderPane.alignment="TOP_CENTER">
+            <padding>
+                <Insets top="25" right="15" bottom="25" left="15"/>
+            </padding>
+
+            <Label text="SELECCIONA UN PROYECTO"
+                   style="-fx-font-size: 18px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #0A6C89;"/>
+
+            <!-- Botones estilo glass modern, nada parecido al anterior -->
+            <Button text="Proyecto 1" maxWidth="Infinity" onAction="#abrirProyecto1"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 2" maxWidth="Infinity" onAction="#abrirProyecto2"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 3" maxWidth="Infinity" onAction="#abrirProyecto3"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 4" maxWidth="Infinity" onAction="#abrirProyecto4"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 5" maxWidth="Infinity" onAction="#abrirProyecto5"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 6" maxWidth="Infinity" onAction="#abrirProyecto6"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 7" maxWidth="Infinity" onAction="#abrirProyecto7"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 8" maxWidth="Infinity" onAction="#abrirProyecto8"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 9" maxWidth="Infinity" onAction="#abrirProyecto9"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+            <Button text="Proyecto 10" maxWidth="Infinity" onAction="#abrirProyecto10"
+                    style="-fx-background-color: rgba(255,255,255,0.65);
+                           -fx-text-fill: #004E68; -fx-font-weight: bold;
+                           -fx-background-radius: 20;
+                           -fx-border-radius: 20;
+                           -fx-border-color: #A4F1FF;
+                           -fx-border-width: 1;
+                           -fx-padding: 10;"/>
+
+        </VBox>
+    </left>
+
+    <!-- CONTENIDO CENTRAL — NUEVO DISEÑO -->
+    <center>
+        <StackPane fx:id="content"
+                   style="-fx-background-color: rgba(255,255,255,0.55);
+                          -fx-background-radius: 20;
+                          -fx-border-radius: 20;
+                          -fx-border-color: #7CD2F8;
+                          -fx-border-width: 2;">
+            <Label text=" Bienvenido al Panel Principal "
+                   style="-fx-font-size: 28px;
+                          -fx-font-weight: bold;
+                          -fx-text-fill: #0077A6;
+                          -fx-effect: dropshadow(gaussian, #A0E6FF, 15, 0.5, 0, 0);"
+                   wrapText="true"/>
+        </StackPane>
+    </center>
+
+</BorderPane>

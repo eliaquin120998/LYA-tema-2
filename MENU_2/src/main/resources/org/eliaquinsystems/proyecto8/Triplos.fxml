@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.eliaquinsystems.proyecto8.TriplosController"
+            prefWidth="800" prefHeight="600"
+            style="-fx-background-color: linear-gradient(to bottom right, #D9F1FF, #EAFBFF);">
+
+    <!-- ENCABEZADO -->
+    <top>
+        <Label text="Gestión de Triplos (Operador, Arg1, Arg2)"
+               style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #006F9A;"
+               BorderPane.alignment="CENTER"/>
+    </top>
+
+    <!-- TABLA DE TRIPLOS -->
+    <center>
+        <TableView fx:id="tablaTriplos" prefHeight="400"
+                   style="-fx-background-color: #FFFFFF; -fx-border-color: #00BFFF; -fx-border-width: 2; -fx-border-radius: 5; -fx-background-radius: 5;">
+            <columns>
+                <TableColumn fx:id="colOperador" text="Operador" prefWidth="100"/>
+                <TableColumn fx:id="colArg1" text="Arg1" prefWidth="100"/>
+                <TableColumn fx:id="colArg2" text="Arg2" prefWidth="100"/>
+                <TableColumn fx:id="colExplicacion" text="Explicación" prefWidth="350"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <!-- INPUTS Y BOTÓN -->
+    <bottom>
+        <HBox spacing="10" alignment="center">
+            <padding>
+                <Insets top="10" right="10" bottom="10" left="10"/>
+            </padding>
+            <children>
+                <TextField fx:id="txtOperador" promptText="Operador" style="-fx-pref-width: 100;"/>
+                <TextField fx:id="txtArg1" promptText="Arg1" style="-fx-pref-width: 100;"/>
+                <TextField fx:id="txtArg2" promptText="Arg2" style="-fx-pref-width: 100;"/>
+                <Button text="Agregar Triplo" onAction="#agregarTriplo"
+                        style="-fx-background-color: #00BFFF; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 5;"/>
+            </children>
+        </HBox>
+    </bottom>
+
+</BorderPane>
